@@ -93,6 +93,10 @@ Shutdown/turn-off your Home Assistant installation and unplug the SD card. Plug 
 6. Wait a few seconds, the **SunFounder** repository will show up in the addon store with Pironman following. If not, try to refresh the page.
 7. Click on Pironman, then click Install.
 
+#### Pironman 5 Ultra
+
+Pironman 5 Ultra has its own add-on, **Pironman 5 Ultra** (slug `pironman5-ultra`), in the same SunFounder repository. It uses the same Docker image as the Pironman 5 Ultra Umbrel app. After adding the repository URL above, install **Pironman 5 Ultra** from the add-on store and turn **Protection mode** off before starting it.
+
 #### Setup
 
 Currently, you need to disable protection mode to allow the addon to access hardware informations.
