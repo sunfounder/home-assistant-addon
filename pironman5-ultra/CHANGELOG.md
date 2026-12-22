@@ -1,3 +1,7 @@
+## [1.4.1] - 2026-12-22
+
+- Update to Pironman 5 1.4.1: InfluxDB is started directly when systemd is not running, fixing the empty dashboard in container installs
+
 ## [1.4.0] - 2026-12-22
 
 - Update to Pironman 5 1.4.0 (Ultra merged into v1; PiPower 5 firmware CLI and the RGB start retry are now in the default branches)

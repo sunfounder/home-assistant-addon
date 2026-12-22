@@ -1,6 +1,6 @@
 name: "Pironman 5 Ultra"
 description: "Pironman 5 Ultra support"
-version: "1.4.0"
+version: "1.4.1"
 slug: "pironman5-ultra"
 image: "sunfounder/pironman5"
 init: false

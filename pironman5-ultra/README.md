@@ -1,7 +1,7 @@
 # Pironman 5 Ultra for Home Assistant
 
 Home Assistant add-on for the Pironman 5 Ultra. The add-on uses the same Docker
-image as the Umbrel app: `sunfounder/pironman5:1.4.0` (the add-on version is
+image as the Umbrel app: `sunfounder/pironman5:1.4.1` (the add-on version is
 the image tag, as the Supervisor requires).
 
 ## Install
