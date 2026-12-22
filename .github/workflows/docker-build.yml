@@ -21,6 +21,7 @@ on:
       - 'pironman5/**'
       - 'pironman5-max/**'
       - 'pironman5-mini/**'
+      - 'pironman5-ultra/**'
       - 'pironman5-nas/**'
       - 'pironman5-ups/**'
       - 'pi-config-wizard/**'
@@ -34,6 +35,7 @@ on:
       - 'pironman5/**'
       - 'pironman5-max/**'
       - 'pironman5-mini/**'
+      - 'pironman5-ultra/**'
       - 'pironman5-nas/**'
       - 'pironman5-ups/**'
       - 'pi-config-wizard/**'
@@ -58,9 +60,9 @@ jobs:
         run: |
           ADDONS=()
           if [ "${{ github.event_name }}" == "workflow_dispatch" ]; then
-            ADDONS=("pironman" "pironman5" "pironman5-max" "pironman5-mini" "pironman5-nas" "pironman5-ups" "pi-config-wizard")
+            ADDONS=("pironman" "pironman5" "pironman5-max" "pironman5-mini" "pironman5-ultra" "pironman5-nas" "pironman5-ups" "pi-config-wizard")
           elif [ "${{ github.event_name }}" == "push" ] && [[ "${{ github.ref }}" == refs/tags/* ]]; then
-            ADDONS=("pironman" "pironman5" "pironman5-max" "pironman5-mini" "pironman5-nas" "pironman5-ups" "pi-config-wizard")
+            ADDONS=("pironman" "pironman5" "pironman5-max" "pironman5-mini" "pironman5-ultra" "pironman5-nas" "pironman5-ups" "pi-config-wizard")
           else
             # Diff against the PR base branch; github.event.before is
             # unreliable with shallow checkouts (fetch-depth: 2).
@@ -70,7 +72,7 @@ jobs:
             fi
             git fetch --depth=2 origin "$BASE_BRANCH" || true
             DIFF="$(git diff --name-only "origin/$BASE_BRANCH"...HEAD 2>/dev/null || git diff --name-only "origin/$BASE_BRANCH" HEAD 2>/dev/null || true)"
-            for addon in pironman pironman5 pironman5-max pironman5-mini pironman5-nas pironman5-ups pi-config-wizard; do
+            for addon in pironman pironman5 pironman5-max pironman5-mini pironman5-ultra pironman5-nas pironman5-ups pi-config-wizard; do
               if echo "$DIFF" | grep -q "^${addon}/"; then
                 ADDONS+=("$addon")
               fi
