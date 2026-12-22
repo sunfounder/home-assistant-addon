@@ -3,7 +3,7 @@
 Home Assistant add-on for the Pironman 5 Ultra. Like the other add-ons in this
 repository it has its own image, `sunfounder/{arch}-pironman5-ultra`, built by
 this add-on's Dockerfile (Pironman 5 Ultra software from the pironman5 `v1`
-branch, 1.4.1).
+branch, 1.4.2).
 
 ## Install
 
