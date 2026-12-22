@@ -1,3 +1,7 @@
+## [1.4.2] - 2026-12-22
+
+- Update to Pironman 5 1.4.2: the CLI ↔ dashboard config sync fixes (the running service reloads config.json after CLI changes; the pipower5 CLI uses the pironman5 config when installed)
+
 ## [1.4.1] - 2026-12-22
 
 - Use a dedicated add-on image `sunfounder/{arch}-pironman5-ultra` (built from this add-on's Dockerfile, like the other Pironman 5 add-ons) instead of the standalone `sunfounder/pironman5` image
