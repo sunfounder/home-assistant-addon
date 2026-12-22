@@ -1,5 +1,7 @@
 ## [1.4.1] - 2026-12-22
 
+- Use a dedicated add-on image `sunfounder/{arch}-pironman5-ultra` (built from this add-on's Dockerfile, like the other Pironman 5 add-ons) instead of the standalone `sunfounder/pironman5` image
+
 - Update to Pironman 5 1.4.1: InfluxDB is started directly when systemd is not running, fixing the empty dashboard in container installs
 
 ## [1.4.0] - 2026-12-22
