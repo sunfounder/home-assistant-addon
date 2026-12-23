@@ -1,3 +1,7 @@
+## [1.4.3] - 2026-12-23
+
+- Bundle and auto-install the official SunFounder Pironman 5 Home Assistant integration (custom_components/sunfounder_pironman5) and register Supervisor discovery
+
 ## [1.4.2] - 2026-12-22
 
 - Update to Pironman 5 1.4.2: the CLI ↔ dashboard config sync fixes (the running service reloads config.json after CLI changes; the pipower5 CLI uses the pironman5 config when installed)

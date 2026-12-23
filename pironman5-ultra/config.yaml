@@ -1,6 +1,6 @@
 name: "Pironman 5 Ultra"
 description: "Pironman 5 Ultra support"
-version: "1.4.2"
+version: "1.4.3"
 slug: "pironman5-ultra"
 image: "sunfounder/{arch}-pironman5-ultra"
 init: false
@@ -36,8 +36,12 @@ devices:
 devicetree: true
 hassio_api: true
 hassio_role: "manager"
+homeassistant_api: true
+discovery:
+  - sunfounder_pironman5
 map:
  - addon_config:rw
+ - homeassistant_config:rw
 environment:
   BLINKA_FORCECHIP: "BCM2XXX"
   RPI_LGPIO_REVISION: "d04170"
