@@ -16,10 +16,9 @@ RUN git clone -b v1 --depth=1 https://github.com/sunfounder/pironman5.git /tmp/p
     && cp -r /tmp/pm5src/scripts/. /root/pironman5/scripts/ \
     && cp /tmp/pm5src/install.sh /tmp/install.sh \
     && bash /tmp/install.sh --variant pipower5 --container \
-    && mkdir -p /opt/sunfounder-ha \
-    && cp -r /tmp/pm5src/custom_components/sunfounder_pipower5 /opt/sunfounder-ha/ \
     && rm -rf /tmp/pm5src /tmp/install.sh
 
+COPY custom_components/sunfounder_pipower5 /opt/sunfounder-ha/sunfounder_pipower5
 COPY ha-bootstrap.sh /ha-bootstrap.sh
 RUN chmod +x /ha-bootstrap.sh
 
