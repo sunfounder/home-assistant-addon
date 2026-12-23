@@ -153,6 +153,11 @@ jobs:
           VERSION="${{ steps.config.outputs.version }}"
           IMAGE_TEMPLATE="${{ steps.config.outputs.image }}"
           
+          # Make the repo-root custom_components available inside the add-on build context
+          if [ -d custom_components ]; then
+            cp -r custom_components "${ADDON}/"
+          fi
+          
           # Parse build.yaml and build for each architecture
           while IFS= read -r line; do
             if [[ "$line" =~ ^[[:space:]]*(aarch64|armv7|armhf|amd64|i386):[[:space:]]*(.*) ]]; then

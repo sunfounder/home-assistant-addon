@@ -18,10 +18,9 @@ RUN git clone -b v1 --depth=1 https://github.com/sunfounder/pironman5.git /tmp/p
     && bash /tmp/install.sh --variant ultra --container \
     && cp /tmp/pm5src/docker-entrypoint.sh /docker-entrypoint.sh \
     && chmod +x /docker-entrypoint.sh \
-    && mkdir -p /opt/sunfounder-ha \
-    && cp -r /tmp/pm5src/custom_components/sunfounder_pironman5 /opt/sunfounder-ha/ \
     && rm -rf /tmp/pm5src /tmp/install.sh
 
+COPY custom_components/sunfounder_pironman5 /opt/sunfounder-ha/sunfounder_pironman5
 COPY ha-bootstrap.sh /ha-bootstrap.sh
 RUN chmod +x /ha-bootstrap.sh
 
